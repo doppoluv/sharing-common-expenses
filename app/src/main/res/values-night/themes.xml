@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SharingCommonExpenses" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121516</item>
+        <item name="android:statusBarColor">#121516</item>
+        <item name="android:navigationBarColor">#121516</item>
+        <item name="android:colorAccent">#84D7BB</item>
+    </style>
+</resources>
